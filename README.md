@@ -8,7 +8,7 @@ Made by **Ali ALSAWAD**.
 
 ## Features
 
-- **Periodic Table** — all 118 elements, with search by name, symbol or atomic number, category filters, property heat maps (electronegativity, mass, density, melting point, state, discovery year) and a full profile for every element.
+- **Periodic Table** — all 118 elements, with search by name, symbol or atomic number, category filters, property heat maps (electronegativity, mass, density, melting point, state, discovery year) and a full profile for every element, including a real photograph where one exists.
 - **Atom Explorer** — four 3D views of every atom:
   - **Atomic structure**: protons and neutrons in the nucleus, with electron shells and counts.
   - **Bohr model**: clearly marked as a simplified model.
@@ -25,6 +25,7 @@ Open `index.html` in a modern browser, or visit the GitHub Pages site for this r
 
 - **Internet connection:** needed for the 3D library ([Three.js](https://threejs.org/) 0.160, loaded from jsDelivr) and the fonts (Manrope and Unbounded, from Google Fonts). Without it, everything except the 3D views still works.
 - **WebGL:** the 3D views need a browser and device with WebGL. Graphics quality adapts automatically and can be set to Low, Medium or High at the bottom of the home page.
+- **Element photos:** loaded live from each element's Wikipedia article (images hosted on Wikimedia Commons), with the photographer and licence shown under each photo. Elements of which no visible amount has ever been made have no photo.
 - **Saved progress:** challenge progress is stored only in your own browser (localStorage).
 
 ## How it is built
@@ -43,4 +44,5 @@ Everything — HTML, CSS and JavaScript — is in the one `index.html` file, so 
 ## Credits
 
 Made by Ali ALSAWAD.
+Element photographs come from [Wikimedia Commons](https://commons.wikimedia.org/) and are credited to their photographers under their own licences (shown with each photo).
 Uses [Three.js](https://threejs.org/) (MIT licence) and the Manrope and Unbounded typefaces (SIL Open Font License).
